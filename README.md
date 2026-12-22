@@ -11,6 +11,6 @@ my infra when it breaks, cut my videos and keep my books.
 - [zunder](https://github.com/elyesghazel/zunder) - launcher and alt+tab for hyprland that looks like a terminal. rust. [site](https://elyesghazel.tech/zunder/)
 - [tspl-label](https://github.com/elyesghazel/tspl-label) - print labels on cheap usb thermal printers from linux, no vendor app
 - [stealthy-firmware](https://github.com/elyesghazel/stealthy-firmware) - esp32-s3 hacker badge: e-ink, ir, wifi tools, totp
-- [dotfiles](https://github.com/elyesghazel/dotfiles) - the arch part
+- [dots](https://github.com/elyesghazel/dots) - the arch part: hyprland, waybar and scripts
 
 [elyesghazel.ch](https://elyesghazel.ch) · [help pay my claude sub (it wrote half of these repos)](https://ko-fi.com/elyesghazel)
